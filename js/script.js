@@ -1,4 +1,4 @@
-console.log("Hello from IM1!");
+console.log("Hello from IM123!");
 
 const searchForm = document.querySelector("#searchForm");
 const submitButton = document.querySelector("#submitButton");
